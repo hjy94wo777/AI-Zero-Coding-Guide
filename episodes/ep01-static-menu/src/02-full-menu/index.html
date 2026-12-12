@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>晨光咖啡 Morning Brew · 线上菜单</title>
+  <!-- 引入样式文件（皮肤）：负责颜色、字体和排版 -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- 1. 顶部店招区域 -->
+  <header class="hero">
+    <div class="hero-inner">
+      <span class="badge">精品现磨 · 线上点单</span>
+      <h1>☕ 晨光咖啡 Morning Brew</h1>
+      <p class="subtitle">现磨精品意式与季节特调 · 手机扫码即点，到店免排队</p>
+      <div class="store-meta">
+        <span>📍 创意园 A 栋 1 层</span>
+        <span>🕒 08:00 - 20:00</span>
+        <span>⚡ 平均 3 分钟出杯</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- 2. 主体内容区域 -->
+  <main class="container">
+    <!-- 分类标签（EP01 为静态展示，EP02 将用 JS 让它可点击筛选） -->
+    <nav class="categories" aria-label="咖啡分类">
+      <span class="cat-pill active">全部推荐</span>
+      <span class="cat-pill">经典意式</span>
+      <span class="cat-pill">燕麦奶咖</span>
+      <span class="cat-pill">清爽特调</span>
+    </nav>
+
+    <!-- 咖啡商品卡片网格 -->
+    <section class="menu-grid" aria-label="咖啡菜单">
+      <article class="coffee-card">
+        <div class="card-cover cover-latte">
+          <span class="card-tag">招牌必点</span>
+          <span class="card-emoji">🥛</span>
+        </div>
+        <div class="card-body">
+          <div class="card-header">
+            <h2>冰燕麦拿铁</h2>
+            <span class="price">¥28</span>
+          </div>
+          <p class="desc">中深烘坚果风味浓缩 + 丝滑燕麦奶，乳糖不耐受友好，尾韵带微微焦糖甜。</p>
+          <div class="card-footer">
+            <span class="spec-hint">支持 冰/热 · 甜度可选</span>
+            <button class="btn-add" type="button">+ 选规格</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="coffee-card">
+        <div class="card-cover cover-americano">
+          <span class="card-tag">提神首选</span>
+          <span class="card-emoji">🧊</span>
+        </div>
+        <div class="card-body">
+          <div class="card-header">
+            <h2>冰萃美式</h2>
+            <span class="price">¥22</span>
+          </div>
+          <p class="desc">埃塞俄比亚水洗豆双份浓缩，干净清冽，隐约柑橘与黑巧香气。</p>
+          <div class="card-footer">
+            <span class="spec-hint">支持 冰/热 · 0 糖低卡</span>
+            <button class="btn-add" type="button">+ 选规格</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="coffee-card">
+        <div class="card-cover cover-dirty">
+          <span class="card-tag">店长推荐</span>
+          <span class="card-emoji">🤎</span>
+        </div>
+        <div class="card-body">
+          <div class="card-header">
+            <h2>厚乳 Dirty</h2>
+            <span class="price">¥30</span>
+          </div>
+          <p class="desc">冰博克厚乳铺底，热浓缩缓慢萃取分层，建议不搅拌大口喝体验冰火层次。</p>
+          <div class="card-footer">
+            <span class="spec-hint">仅冰饮 · 黄金比例</span>
+            <button class="btn-add" type="button">+ 选规格</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="coffee-card">
+        <div class="card-cover cover-coconut">
+          <span class="card-tag">人气爆款</span>
+          <span class="card-emoji">🥥</span>
+        </div>
+        <div class="card-body">
+          <div class="card-header">
+            <h2>生椰拿铁</h2>
+            <span class="price">¥26</span>
+          </div>
+          <p class="desc">冷榨生椰乳碰撞现磨意式浓缩，入口清甜丝滑，下午茶解腻神器。</p>
+          <div class="card-footer">
+            <span class="spec-hint">支持 冰/热 · 甜度可选</span>
+            <button class="btn-add" type="button">+ 选规格</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="coffee-card">
+        <div class="card-cover cover-orange">
+          <span class="card-tag">季节限定</span>
+          <span class="card-emoji">🍊</span>
+        </div>
+        <div class="card-body">
+          <div class="card-header">
+            <h2>鲜橙冰美式</h2>
+            <span class="price">¥29</span>
+          </div>
+          <p class="desc">现榨甜橙汁与气泡水打底，顶部注入浅烘浓缩，酸甜清爽像喝果汁。</p>
+          <div class="card-footer">
+            <span class="spec-hint">仅冰饮 · 清爽果咖</span>
+            <button class="btn-add" type="button">+ 选规格</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="coffee-card">
+        <div class="card-cover cover-mocha">
+          <span class="card-tag">甜品风味</span>
+          <span class="card-emoji">🍫</span>
+        </div>
+        <div class="card-body">
+          <div class="card-header">
+            <h2>海盐黑巧摩卡</h2>
+            <span class="price">¥32</span>
+          </div>
+          <p class="desc">70% 法芙娜黑巧酱融合鲜奶与浓缩，点缀一抹海盐，甜而不腻。</p>
+          <div class="card-footer">
+            <span class="spec-hint">支持 冰/热 · 甜度可选</span>
+            <button class="btn-add" type="button">+ 选规格</button>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <!-- 3. 底部提示 -->
+  <footer class="footer">
+    <p>☕ 晨光咖啡 Morning Brew · 用心做好每一杯咖啡</p>
+  </footer>
+</body>
+</html>

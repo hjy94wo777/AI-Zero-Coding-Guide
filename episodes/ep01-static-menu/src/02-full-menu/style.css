@@ -1,0 +1,232 @@
+/* =====================================================
+   晨光咖啡 Morning Brew — EP01 视觉样式表（皮肤层）
+   提示：试着修改下面 :root 里的主题色，刷新网页看看变化！
+   ===================================================== */
+
+:root {
+  --bg: #faf6f1;            /* 整体背景：温暖米白 */
+  --surface: #ffffff;       /* 卡片底色：纯白 */
+  --text-main: #2c1e16;     /* 主文字：深烘咖啡褐 */
+  --text-muted: #7a6558;    /* 辅助文字：浅棕灰 */
+  --accent: #b45f2c;        /* 品牌主色：焦糖棕 */
+  --accent-dark: #8e461b;   /* 按钮悬停深色 */
+  --border: #ede3d8;        /* 柔和边框 */
+  --radius: 16px;           /* 统一圆角 */
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+  background-color: var(--bg);
+  color: var(--text-main);
+  line-height: 1.6;
+}
+
+/* 1. 顶部店招 */
+.hero {
+  background: linear-gradient(135deg, #3b2417 0%, #6b3e26 60%, #9b5a34 100%);
+  color: #fff8f0;
+  padding: 48px 20px 40px;
+  text-align: center;
+}
+
+.hero-inner {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.badge {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  letter-spacing: 0.5px;
+  margin-bottom: 14px;
+}
+
+.hero h1 {
+  font-size: clamp(26px, 4vw, 38px);
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  font-size: 15px;
+  color: rgba(255, 248, 240, 0.88);
+  margin-bottom: 20px;
+}
+
+.store-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px 20px;
+  font-size: 13px;
+  color: rgba(255, 248, 240, 0.85);
+}
+
+/* 2. 主体容器 */
+.container {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 28px 20px 56px;
+}
+
+/* 分类标签 */
+.categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.cat-pill {
+  padding: 8px 18px;
+  border-radius: 999px;
+  font-size: 14px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.cat-pill.active,
+.cat-pill:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
+}
+
+/* 咖啡卡片网格（自适应手机/平板/电脑） */
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 22px;
+}
+
+.coffee-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 4px 16px rgba(44, 30, 22, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.coffee-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(44, 30, 22, 0.1);
+}
+
+/* 封面色块 */
+.card-cover {
+  height: 136px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cover-latte     { background: linear-gradient(135deg, #f3dfc8, #d9b08c); }
+.cover-americano { background: linear-gradient(135deg, #d7ccc8, #8d6e63); }
+.cover-dirty     { background: linear-gradient(135deg, #e6ccb2, #7f5539); }
+.cover-coconut   { background: linear-gradient(135deg, #f0f4ef, #cddbd0); }
+.cover-orange    { background: linear-gradient(135deg, #ffe5b4, #f4a261); }
+.cover-mocha     { background: linear-gradient(135deg, #d6bfa9, #5c3a21); }
+
+.card-emoji {
+  font-size: 52px;
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.15));
+}
+
+.card-tag {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: rgba(44, 30, 22, 0.78);
+  color: #fff8f0;
+  font-size: 12px;
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+
+/* 卡片正文 */
+.card-body {
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 8px;
+}
+
+.card-header h2 {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.price {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.desc {
+  font-size: 13.5px;
+  color: var(--text-muted);
+  margin-bottom: 16px;
+  flex: 1;
+}
+
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 12px;
+  border-top: 1px dashed var(--border);
+}
+
+.spec-hint {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.btn-add {
+  background: var(--accent);
+  color: #ffffff;
+  border: none;
+  border-radius: 999px;
+  padding: 7px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.btn-add:hover {
+  background: var(--accent-dark);
+}
+
+/* 3. 页脚 */
+.footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 13px;
+  color: var(--text-muted);
+  border-top: 1px solid var(--border);
+}
