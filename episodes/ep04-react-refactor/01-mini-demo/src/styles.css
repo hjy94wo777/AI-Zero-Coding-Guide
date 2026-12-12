@@ -1,0 +1,82 @@
+body {
+  background-color: #faf6f1;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+  color: #2c1e16;
+  margin: 0;
+}
+
+.mini-wrap {
+  max-width: 420px;
+  margin: 48px auto;
+  padding: 0 20px;
+}
+
+.mini-title {
+  font-size: 24px;
+  margin: 0 0 6px;
+}
+
+.mini-slogan {
+  color: #7a6558;
+  font-size: 14px;
+  margin: 0 0 20px;
+}
+
+.mini-card {
+  background: #ffffff;
+  border: 1px solid #ede3d8;
+  border-radius: 14px;
+  padding: 20px;
+  margin-bottom: 16px;
+}
+
+.mini-card h2 {
+  margin: 0 0 8px;
+}
+
+.desc {
+  color: #7a6558;
+  font-size: 14px;
+  margin: 0 0 16px;
+}
+
+.mini-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.price {
+  font-size: 22px;
+  font-weight: 700;
+  color: #b45f2c;
+}
+
+.btn-add {
+  background: #b45f2c;
+  color: #ffffff;
+  border: none;
+  border-radius: 999px;
+  padding: 8px 16px;
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-ghost {
+  background: #f0e6dc;
+  color: #5c4333;
+  border: none;
+  border-radius: 999px;
+  padding: 8px 14px;
+  font-size: 13.5px;
+  cursor: pointer;
+}
+
+.mini-bar {
+  background: #3b2417;
+  color: #fff8f0;
+  padding: 14px 20px;
+  border-radius: 12px;
+  font-size: 15px;
+}
