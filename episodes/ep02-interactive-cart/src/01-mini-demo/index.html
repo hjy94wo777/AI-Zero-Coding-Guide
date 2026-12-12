@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <title>晨光咖啡 · EP02 极简 JS 交互</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <h1 class="shop-title">☕ 晨光咖啡</h1>
+  <p class="shop-slogan">给静态菜单装上“肌肉和神经”——点击按钮试试！</p>
+
+  <!-- 咖啡卡片：给需要被 JS 操控的按钮贴上唯一身份证 id="buy-btn" -->
+  <div class="coffee-card">
+    <h2>冰萃美式</h2>
+    <p class="desc">现磨双份浓缩，干净清爽，提神首选。</p>
+
+    <span class="price">¥22</span>
+    <button id="buy-btn" class="buy-btn" type="button">+ 来一杯</button>
+    <button id="reset-btn" class="reset-btn" type="button">清空</button>
+  </div>
+
+  <!-- 实时结果展示区：给数字贴上 id，方便 JS 随时改写 -->
+  <div class="cart-bar">
+    已点：<strong id="count">0</strong> 杯 ｜ 总价：<strong id="total">¥0</strong>
+  </div>
+
+  <!-- 【JS 联动关键】把 <script> 放在 </body> 前，确保页面元素先画完，JS 再来找它们 -->
+  <script src="app.js"></script>
+</body>
+</html>

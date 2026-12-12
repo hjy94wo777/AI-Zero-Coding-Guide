@@ -1,0 +1,64 @@
+body {
+  background-color: #faf6f1;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+  padding: 40px;
+  color: #2c1e16;
+}
+
+.shop-title {
+  margin: 0 0 6px;
+}
+
+.shop-slogan {
+  color: #7a6558;
+  margin: 0 0 24px;
+}
+
+.coffee-card {
+  background-color: #ffffff;
+  border: 1px solid #e6d8ca;
+  border-radius: 14px;
+  padding: 20px;
+  max-width: 320px;
+  margin-bottom: 16px;
+}
+
+.desc {
+  color: #666666;
+  font-size: 14px;
+}
+
+.price {
+  color: #b45f2c;
+  font-size: 22px;
+  font-weight: bold;
+  margin-right: 12px;
+}
+
+.buy-btn {
+  background-color: #b45f2c;
+  color: #ffffff;
+  border: none;
+  border-radius: 999px;
+  padding: 8px 16px;
+  cursor: pointer;
+}
+
+.reset-btn {
+  background-color: #f0e6dc;
+  color: #5c4333;
+  border: none;
+  border-radius: 999px;
+  padding: 8px 14px;
+  margin-left: 6px;
+  cursor: pointer;
+}
+
+.cart-bar {
+  background-color: #3b2417;
+  color: #fff8f0;
+  padding: 14px 20px;
+  border-radius: 12px;
+  max-width: 320px;
+  font-size: 15px;
+}
